@@ -1,0 +1,99 @@
+/* Le fond : ton image, avec du noir si elle ne charge pas */
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Arial, sans-serif;
+    color: white;
+    background-color: #0b0d17;
+    background-image: url("../img/fondindex.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* L'en-tête */
+header {
+    text-align: center;
+    padding-top: 60px;
+}
+header h1 {
+    font-size: 44px;
+    font-weight: 600;
+    margin: 0;
+    background: linear-gradient(90deg, white, #9ec5ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+header h2 {
+    font-size: 22px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 10px 0;
+}
+.accroche {
+    color: #64d2ff;
+}
+
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    list-style-type: none;
+    width: fit-content;
+    margin: 40px auto;
+    padding: 8px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+nav ul li a {
+    display: block;
+    padding: 10px 22px;
+    border-radius: 14px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.fenetre {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+.barre {
+    padding: 14px 18px;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+.point {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+.rouge { background-color: red; }
+.jaune { background-color:yellow; }
+.vert  { background-color: green; }
+.contenu {
+    padding: 10px 30px 30px 30px;
+    text-align: center;
+    line-height: 1.6;
+}
+.contenu h3 {
+    font-weight: 600;
+}

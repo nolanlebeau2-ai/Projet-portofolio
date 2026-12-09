@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Arial, sans-serif;
+    color: white;
+    background-color: #0b0d17;
+    background-image: url("../img/fondindex.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+header {
+    text-align: center;
+    padding-top: 60px;
+}
+header h1 {
+    font-size: 44px;
+    font-weight: 600;
+    margin: 0;
+    background: linear-gradient(90deg, white, #9ec5ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+header h2 {
+    font-size: 22px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 10px 0;
+}
+.accroche {
+    color: #64d2ff;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    list-style-type: none;
+    width: fit-content;
+    margin: 40px auto;
+    padding: 8px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+nav ul li a {
+    display: block;
+    padding: 10px 22px;
+    border-radius: 14px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+section {
+ display: flex;
+    align-items: center;
+    gap: 24px;
+    width: 75vw;                 /* Force la même largeur pour toutes les sections */
+    box-sizing: border-box;      /* Évite que le padding change la largeur */
+    margin: 15px auto;           /* Centre chaque section l'une sous l'autre */
+    padding: 24px 32px;          /* Espace intérieur propre */
+    border-radius: 20px;
+    background-color: #007AFF;
+    color: white;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+.Presentation {
+    justify-content: center;
+    background-color:transparent;
+    font-size: large;
+}
+.Presentation h1 {
+    margin: 0;
+}
+
+/* Empile les sections du main l'une sous l'autre */
+.motivations {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Colonne de gauche : largeur fixe pour aligner les barres verticales */
+.motivations h2 {
+    width: 260px;                /* Même largeur pour tous les titres */
+    flex-shrink: 0;              /* Empêche le titre de rétrécir */
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #111;
+    margin: 0;
+    padding-right: 24px;
+    border-right: 2px solid rgba(0, 0, 0, 0.3);
+}
+
+/* Colonne de droite : le texte ou la liste */
+.motivations p,
+.motivations ol,
+.motivations ul {
+    flex: 1;                     /* Prend tout l'espace restant à droite */
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+}
