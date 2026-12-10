@@ -7,8 +7,8 @@
 }
 @media (max-width: 1023px) {
   .Presentation h1 {
-    font-size: 1.8rem;
-    text-align: center;
+        font-size: 1.8rem;
+         text-align: center;
     }
 }
 @media screen and (max-width: 1024px){
@@ -113,16 +113,15 @@ article p {
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Arial, sans-serif;
     font-size: large;
 }
-.soon {
-    text-align: center;
-    font-size: 70px;
-    color:grey;
-    padding: 200px;
-}
 img {
-  max-width: 100%; 
-  height: 75%;  
-  display: block;  
+    max-width: 100%; 
+    height: 75%;  
+    display: block;  
+}
+.article video {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
 }
 footer {
     text-align: center;

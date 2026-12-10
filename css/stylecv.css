@@ -156,6 +156,15 @@ section ul li span {
     color:black;
     font-family: 'Courier New', Courier, monospace;
 }
+table, table th, table td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px 150px;
+    font-size: 15px;
+    margin:0 auto;
+    
+
+}
 footer {
     text-align: center;
 }

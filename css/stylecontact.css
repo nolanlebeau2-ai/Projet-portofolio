@@ -11,13 +11,11 @@ label:has(+ input:required)::before {
     content: "*"
 }
 input,
-textarea,
-select {
+textarea{
     color:white;
     background-color: transparent;
 }
-textarea {
-    color:white;
+select {
     background-color: transparent;
 }
 @media screen and (orientation:portrait) {

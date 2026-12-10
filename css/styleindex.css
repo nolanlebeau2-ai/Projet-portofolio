@@ -46,7 +46,14 @@ header h2 {
 .accroche {
     color: #64d2ff;
 }
-
+img {
+    display: block;
+    width: 200px;
+    height: 200px;
+    margin: 0 auto; 
+    border-radius: 50%; 
+    object-fit: cover;
+}
 
 nav ul {
     display: flex;
