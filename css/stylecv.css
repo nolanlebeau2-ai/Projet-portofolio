@@ -1,3 +1,49 @@
+@media screen and (orientation:portrait) {
+    .fond {
+        background-image: url("../img/fondindex.jpg");
+        height:100vh;
+        background-size:cover;
+    }
+}
+@media (max-width: 1023px) {
+  .Presentation h1 {
+    font-size: 1.8rem;
+    text-align: center;
+    }
+}
+@media screen and (max-width: 1024px) {
+  .motivations {
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .motivations section {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  .motivations section h2,
+  .motivations section p,
+  .motivations section ul {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    padding-left: 0;
+    box-sizing: border-box;
+  }
+
+  .motivations section ul {
+    padding-left: 20px;
+  }
+}
+
 body {
     margin: 0;
     min-height: 100vh;
@@ -28,10 +74,6 @@ header h2 {
     font-weight: 400;
     color: rgba(255, 255, 255, 0.7);
     margin: 10px 0;
-}
-.accroche {
-    color: #64d2ff;
-    margin: 0;
 }
 
 nav ul {
@@ -64,12 +106,12 @@ section {
  display: flex;
     align-items: center;
     gap: 24px;
-    width: 75vw;                 /* Force la même largeur pour toutes les sections */
-    box-sizing: border-box;      /* Évite que le padding change la largeur */
-    margin: 15px auto;           /* Centre chaque section l'une sous l'autre */
-    padding: 24px 32px;          /* Espace intérieur propre */
+    width: 75vw;                 
+    box-sizing: border-box;      
+    margin: 15px auto;           
+    padding: 24px 32px;          
     border-radius: 20px;
-    background-color: #007AFF;
+    background-color: yellowgreen;
     color: white;
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
@@ -85,16 +127,15 @@ section {
     margin: 0;
 }
 
-/* Empile les sections du main l'une sous l'autre */
 .motivations {
     display: flex;
     flex-direction: column;
 }
 
-/* Colonne de gauche : largeur fixe pour aligner les barres verticales */
+
 .motivations h2 {
-    width: 260px;                /* Même largeur pour tous les titres */
-    flex-shrink: 0;              /* Empêche le titre de rétrécir */
+    width: 260px;             
+    flex-shrink: 0;            
     font-size: 1.4rem;
     font-weight: 600;
     color: #111;
@@ -103,12 +144,18 @@ section {
     border-right: 2px solid rgba(0, 0, 0, 0.3);
 }
 
-/* Colonne de droite : le texte ou la liste */
 .motivations p,
 .motivations ol,
 .motivations ul {
-    flex: 1;                     /* Prend tout l'espace restant à droite */
+    flex: 1;                     
     font-size: 1rem;
     line-height: 1.6;
     margin: 0;
+}
+section ul li span {
+    color:black;
+    font-family: 'Courier New', Courier, monospace;
+}
+footer {
+    text-align: center;
 }

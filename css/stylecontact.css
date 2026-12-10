@@ -1,0 +1,124 @@
+input:user-invalid {
+    border :2px solid red;
+    border-radius: 8px;
+    background-color: rosybrown;
+}
+input:user-valid {
+    border:2px solid green;
+    border-radius: 8px;
+}
+label:has(+ input:required)::before {
+    content: "*"
+}
+input,
+textarea,
+select {
+    color:white;
+    background-color: transparent;
+}
+textarea {
+    color:white;
+    background-color: transparent;
+}
+@media screen and (orientation:portrait) {
+    .fond {
+        background-image: url("../img/fondindex.jpg");
+        height:100vh;
+        background-size:cover;
+    }
+}
+@media (max-width: 1023px) {
+  .Presentation h1 {
+    font-size: 1.8rem;
+    text-align: center;
+    box-sizing: border-box;
+    width: 100%;
+    }
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Arial, sans-serif;
+    color: white;
+    background-color: #0b0d17;
+    background-image: url("../img/fondindex.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+header {
+    text-align: center;
+    padding-top: 60px;
+}
+header h1 {
+    font-size: 44px;
+    font-weight: 600;
+    margin: 0;
+    background: linear-gradient(90deg, white, #9ec5ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+header h2 {
+    font-size: 22px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 10px 0;
+}
+.accroche {
+    color: #64d2ff;
+}
+
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    list-style-type: none;
+    width: fit-content;
+    margin: 40px auto;
+    padding: 8px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+nav ul li a {
+    display: block;
+    padding: 10px 22px;
+    border-radius: 14px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+fieldset {
+    border-radius: 12px;
+    border-color: white;
+    font-weight: 600;
+    margin: 0;
+    background: linear-gradient(90deg, white, #9ec5ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+button {
+    font-weight: 600;
+    margin: 0;
+    background: linear-gradient(90deg, white, #9ec5ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+footer {
+    text-align: center;
+}

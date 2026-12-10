@@ -1,11 +1,86 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link href="css/stylecontact.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/IconeIt.png">
+    <title>Contact</title>
 </head>
 <body>
-    
+    <header>
+        <h1>Mon Portfolio</h1>
+        <h2>Lebeau Nolan</h2>
+        <p class="accroche">Étudiant en BTS CIEL</p>
+    </header>
+    <main>
+        <nav class="nav">
+         <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="cv.html">Mon CV</a></li>
+                 <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <form  action="" method="POST">
+            <fieldset>
+                <legend>Identité</legend>
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" placeholder="Dupont" pattern="[a-zA-Z]{2-40}" required>
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" name="prenom" placeholder="Jean" pattern="[a-zA-Z]{2-40}" required>
+                <label for="email">Email :</label>
+                <input type="email" name="email" id="email" required placeholder="ex@domaine.fr">
+                <label for="tel">Telephone :</label>
+                <input type="tel" name="tel" id="tel" pattern="0[0-9]{9}" placeholder="061234568" title="Votre numero doit commencer par 0">
+                <label for="date">Date de naissance :</label>
+                <input type="date" name="date" id="date" min="2011-01-01" title="Etre nee avant le 2011-01-01">
+                <label for="postale">Code postale :</label>
+                <input type="text" name="postale" id="postale" pattern="[0-9]{5}"  title="Entrez un code postal à 5 chiffres (ex. : 75001)">
+                <label for="pseudo">Pseudo :</label>
+                <input type="text" id="pseudo" name="pseudo" pattern="[a-z0-9]{3,15}" title=" pseudo obligatoire de 3 à 15 caractères, lettres minuscules ou chiffres" required>
+        </fieldset>
+            <fieldset>
+                <legend>Préférences</legend>
+                <label for="debutant">Débutant</label>
+                <input type="radio" name="niveau" id="debutant" value="debutant" checked > 
+                <label for="intermediaire">intermediaire</label>
+                <input type="radio" name="niveau" id="intermediaire" value="intermédiaire"> 
+                <label for="confirme">Confirmé</label>
+                <input type="radio" name="niveau" id="confirme" value="confirme">
+                <br>
+                <label for="capteurs">Intérêt :</label>
+                <input type="checkbox" name="capteurs" id="capteurs" value="capteurs"> Capteurs
+                <label for="robotique"></label>
+                <input type="checkbox" name="robotique" id="robotique" value="robotique"> Robotiques
+                <label for="domotique"></label>
+                <input type="checkbox" name="domotique" id="domotique" value="domotique"> domotique
+                <label for="reseau"></label>
+                <input type="checkbox" name="reseau" id="reseau" value="reseau"> Réseau
+                <br>
+                <label for="creneau">Créneau :</label>
+                <select name="creneau" id="creneau">
+                    <option value="1">Mardi soir</option>
+                    <option value="2">Mercredi après-midi</option>
+                    <option value="3">Jeudi midi</option>
+                </select>
+            </fieldset>
+            <fieldset>
+                <legend>Votre Projet</legend>
+                <label for="description"></label>
+                <textarea name="description" id="description" rows="5" minlength="20" placeholder="Au moins 20 caractères"></textarea>
+                <br>
+                <label for="image">Photo :</label>
+                <input type="file" name="photo" id="image" accept="image/*" multiple>
+                <br>
+                <label for="reglement">Réglement :</label>
+                <input type="checkbox" name="reglement" id="reglement" value="accept" required> J'accepte le règlement du club
+            </fieldset>
+            <button type="submit">Envoyer</button>
+            <button type="reset">Effacer</button>
+        </form>
+    </main>
+    <footer>
+        <p>Mentions Légales</p>
+    </footer>
 </body>
 </html>

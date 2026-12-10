@@ -66,3 +66,4 @@
 -   Conservation du style du body de l'index
 
 -   Création de section distincte pour chaque projet
+---

@@ -1,3 +1,29 @@
+@media screen and (orientation:portrait) {
+    .fond {
+        background-image: url("../img/fondindex.jpg");
+        height:100vh;
+        background-size:cover;
+    }
+}
+@media (max-width: 1023px) {
+  .Presentation h1 {
+    font-size: 1.8rem;
+    text-align: center;
+    }
+}
+@media screen and (max-width: 1024px){
+    .article {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        padding:10px;
+    }
+}
+
 body {
     margin: 0;
     min-height: 100vh;
@@ -97,4 +123,7 @@ img {
   max-width: 100%; 
   height: 75%;  
   display: block;  
+}
+footer {
+    text-align: center;
 }
